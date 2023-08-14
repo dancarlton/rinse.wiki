@@ -1,9 +1,4 @@
-# Tech Spec
-
-## **Table of contents**
-
-- [Tech Spec](#tech-spec)
-  - [**Table of contents**](#table-of-contents)
+# **Table of contents**
 - [**Problem statement**](#problem-statement)
 - [**Proposed solution**](#proposed-solution)
 - [**Risks**](#risks)
